@@ -1,0 +1,13 @@
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\bin\Debug\net10.0\Contatos.Domain.deps.json
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\bin\Debug\net10.0\Contatos.Domain.dll
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\bin\Debug\net10.0\Contatos.Domain.pdb
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.AssemblyInfoInputs.cache
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.AssemblyInfo.cs
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.sourcelink.json
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.dll
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\refint\Contatos.Domain.dll
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.Domain.pdb
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\ref\Contatos.Domain.dll
+C:\Users\bryan.osouza2\source\repos\FitLife\Desktop\Contatos\Contatos.Domain\obj\Debug\net10.0\Contatos.EB5AC245.Up2Date

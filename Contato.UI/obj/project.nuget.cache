@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "mk1UQKIcId4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\bryan.osouza2\\source\\repos\\FitLife\\Desktop\\Contatos\\Contato.UI\\Contato.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bryan.osouza2\\.nuget\\packages\\guna.ui2.winforms\\2.0.5.1\\guna.ui2.winforms.2.0.5.1.nupkg.sha512",
+    "C:\\Users\\bryan.osouza2\\.nuget\\packages\\system.management\\10.0.14\\system.management.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

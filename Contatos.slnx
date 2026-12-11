@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Contato.Application/Contato.Application.csproj" />
+  <Project Path="Contato.Infrastructure/Contato.Infrastructure.csproj" />
+  <Project Path="Contato.UI/Contato.UI.csproj" />
+  <Project Path="Contatos.Domain/Contatos.Domain.csproj" />
+</Solution>

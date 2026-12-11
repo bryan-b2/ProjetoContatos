@@ -1,0 +1,115 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Contato.UI/1.0.0": {
+        "dependencies": {
+          "Contato.Infrastructure": "1.0.0",
+          "Contatos.Domain": "1.0.0",
+          "Guna.UI2.WinForms": "2.0.5.1"
+        },
+        "runtime": {
+          "Contato.UI.dll": {}
+        }
+      },
+      "Guna.UI2.WinForms/2.0.5.1": {
+        "dependencies": {
+          "System.Management": "10.0.14"
+        },
+        "runtime": {
+          "lib/net10.0-windows7.0/Guna.UI2.dll": {
+            "assemblyVersion": "2.0.5.1",
+            "fileVersion": "2.0.5.1"
+          }
+        }
+      },
+      "System.Management/10.0.14": {
+        "runtime": {
+          "lib/net10.0/System.Management.dll": {
+            "assemblyVersion": "10.0.0.14",
+            "fileVersion": "10.0.1426.52326"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.14",
+            "fileVersion": "10.0.1426.52326"
+          }
+        }
+      },
+      "Contato.Application/1.0.0": {
+        "dependencies": {
+          "Contatos.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Contato.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Contato.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Contato.Application": "1.0.0",
+          "Contatos.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Contato.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Contatos.Domain/1.0.0": {
+        "runtime": {
+          "Contatos.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Contato.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Guna.UI2.WinForms/2.0.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-emUVoKfe0EpsJkLQ9sjXq60LQbekWtAroG+16sDO0Uo0wqtjxEG7Q52sJZDuT72g6pO8sB9qyy0XISPauRlH/Q==",
+      "path": "guna.ui2.winforms/2.0.5.1",
+      "hashPath": "guna.ui2.winforms.2.0.5.1.nupkg.sha512"
+    },
+    "System.Management/10.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ywAltakc72Oe7liNatclpyq8oiLYx0VMSjQvphlsbPbiQ9glrV3JKvn5M2xFbsOzzh8sV3QAiUdmu2AV/ffN7Q==",
+      "path": "system.management/10.0.14",
+      "hashPath": "system.management.10.0.14.nupkg.sha512"
+    },
+    "Contato.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Contato.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Contatos.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
